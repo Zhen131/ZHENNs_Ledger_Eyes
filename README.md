@@ -4,7 +4,7 @@ Reads 38,091 market posts, sorts them into bullish, neutral and bearish, then lo
 
 ![Two dashboards and a cross table for 30 posts of the sample](docs/img/crowd-dashboards.png)
 
-Chapter 10 of the notebook on the first 30 posts of chapter 9's test set, from the repository's sample. **This only shows how the functions are used; it is not an evaluation**: the sentiment model was trained on chapter 5's training set, which may hold some of these posts.
+Left: the share of bearish, neutral and bullish posts. Middle: the share of posts on each of six levels, by what they pay attention to. Right: the number of posts for each sentiment and level. These are just 30 posts from the repository's sample. **This only shows how the functions are used; it is not an evaluation**: the sentiment model was trained on chapter 5's training set, which may hold some of these posts.
 
 ## What it does
 
@@ -48,7 +48,7 @@ What the two checks do is in [docs/checks.md](docs/checks.md).
 
 ## Level pre-labels
 
-A second kind of silver label, for stock tweets: **what does a post pay attention to, and how close to cash is it?**
+Besides the dataset's bullish, neutral and bearish labels, stock tweets get a level label: **what does a post pay attention to, and how close to cash is it?**
 
 The six levels, in ladder order: `assets_dividends`, `earnings`, `revenue_business`, `price_chart`, `story_macro`, `emotion_only`.
 
